@@ -1,0 +1,44 @@
+{
+  "gdp_monthlymeans": {
+    "filename": "gdp_monthlymeans.nc",
+    "bytes": 22049676,
+    "sha256": "455030cd7a460c97c61c0c8d38f66b99cf76bfe95235359462c7a62310414c3a",
+    "shape_U": [
+      12,
+      461,
+      249
+    ]
+  },
+  "gdp_variance": {
+    "filename": "gdp_variance.nc",
+    "bytes": 2764876,
+    "sha256": "269180dd5d2e1c17ccecdd07308d7e7429a33407ce97a5dbad3fef255ad7c2ce"
+  },
+  "ascat_wind": {
+    "filename": "ascat_wind_2014_2016.nc",
+    "bytes": 31235592,
+    "sha256": "6963209cd09517f2b83088d3fb49222a13f5de5f014dd7a3f4997e60da887c0f",
+    "shape_x_wind": [
+      34,
+      1,
+      249,
+      461
+    ]
+  },
+  "soda_surface": {
+    "filename": "soda_surface_2014_2015.nc",
+    "bytes": 5090096,
+    "sha256": "9ba723d95834d17c3c583bbf0526f3f1b63b888ddde6fb9a30aa72c57f639fc2",
+    "shape_u": [
+      22,
+      1,
+      125,
+      231
+    ]
+  },
+  "gdp_tracks": {
+    "filename": "gdp_tracks_io_2005_2024.npz",
+    "bytes": 8349806,
+    "sha256": "a1448fd6306db1e9eb65aef889d2a1259f297cee8dfd89c6390f0e9c449e79d2"
+  }
+}

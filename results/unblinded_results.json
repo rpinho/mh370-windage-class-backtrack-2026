@@ -1,0 +1,1009 @@
+{
+  "n_items": 12,
+  "lat_grid": [
+    -40.0,
+    -39.0,
+    -38.0,
+    -37.0,
+    -36.0,
+    -35.0,
+    -34.0,
+    -33.0,
+    -32.0,
+    -31.0,
+    -30.0,
+    -29.0,
+    -28.0,
+    -27.0,
+    -26.0,
+    -25.0,
+    -24.0,
+    -23.0,
+    -22.0,
+    -21.0,
+    -20.0
+  ],
+  "items": [
+    {
+      "item_id": "REU_FLAPERON",
+      "class_id": "C1_AIRFOIL",
+      "location": "Saint-Andre, Reunion Island",
+      "found_date": "2015-07-29",
+      "days_since_crash": 508,
+      "lat": -20.92,
+      "lon": 55.66
+    },
+    {
+      "item_id": "PEMBA_OUTBOARD_FLAP",
+      "class_id": "C1_AIRFOIL",
+      "location": "Kojani, Pemba Island, Tanzania",
+      "found_date": "2016-06-20",
+      "days_since_crash": 835,
+      "lat": -5.25,
+      "lon": 39.83
+    },
+    {
+      "item_id": "MOZ_FLAP_FAIRING",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "Linga Linga / Inhambane, Mozambique",
+      "found_date": "2015-12-27",
+      "days_since_crash": 659,
+      "lat": -23.72,
+      "lon": 35.4
+    },
+    {
+      "item_id": "MOZ_HORIZ_STAB",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "Vilankulo (Paluma), Mozambique",
+      "found_date": "2016-02-27",
+      "days_since_crash": 721,
+      "lat": -22.0,
+      "lon": 35.33
+    },
+    {
+      "item_id": "MAU_ILOT_BERNACHE",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "Ilot Bernache, Mauritius",
+      "found_date": "2016-05-10",
+      "days_since_crash": 794,
+      "lat": -20.04,
+      "lon": 57.69
+    },
+    {
+      "item_id": "MAD_SAINTE_MARIE",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "Ile Sainte-Marie, Madagascar",
+      "found_date": "2016-06-06",
+      "days_since_crash": 821,
+      "lat": -16.9,
+      "lon": 49.9
+    },
+    {
+      "item_id": "MAD_ANTSIRAKA",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "Antsiraka, Madagascar",
+      "found_date": "2016-06-12",
+      "days_since_crash": 827,
+      "lat": -15.5,
+      "lon": 50.45
+    },
+    {
+      "item_id": "ZAF_EAST_LONDON",
+      "class_id": "C2_FLAT_PANEL",
+      "location": "East London / Eastern Cape, South Africa",
+      "found_date": "2016-08-25",
+      "days_since_crash": 901,
+      "lat": -33.02,
+      "lon": 27.91
+    },
+    {
+      "item_id": "ZAF_MOSSEL_COWLING",
+      "class_id": "C3_CURVED_INTERIOR",
+      "location": "Mossel Bay, South Africa",
+      "found_date": "2016-03-22",
+      "days_since_crash": 745,
+      "lat": -34.18,
+      "lon": 22.15
+    },
+    {
+      "item_id": "ROD_CABIN_BULKHEAD",
+      "class_id": "C3_CURVED_INTERIOR",
+      "location": "Mourouk, Rodrigues Island, Mauritius",
+      "found_date": "2016-03-30",
+      "days_since_crash": 753,
+      "lat": -19.72,
+      "lon": 63.42
+    },
+    {
+      "item_id": "MAU_RIAMBEL_INTERIOR",
+      "class_id": "C3_CURVED_INTERIOR",
+      "location": "Riambel, Mauritius",
+      "found_date": "2016-05-12",
+      "days_since_crash": 796,
+      "lat": -20.51,
+      "lon": 57.47
+    },
+    {
+      "item_id": "ZAF_KNYSNA_COWLING",
+      "class_id": "C3_CURVED_INTERIOR",
+      "location": "Knysna / Mossel Bay coast, South Africa",
+      "found_date": "2016-05-24",
+      "days_since_crash": 808,
+      "lat": -34.05,
+      "lon": 23.05
+    }
+  ],
+  "model_a_preregistered": {
+    "combined_mean_lat": -29.1471,
+    "combined_sd_lat": 3.9915,
+    "combined_map_lat": -30.0,
+    "combined_ci90": [
+      -36.1253,
+      -22.2043
+    ],
+    "combined_posterior": [
+      0.002239,
+      0.002586,
+      0.008747,
+      0.013227,
+      0.026524,
+      0.026524,
+      0.047229,
+      0.074861,
+      0.077336,
+      0.104415,
+      0.105119,
+      0.105119,
+      0.086018,
+      0.086018,
+      0.049778,
+      0.049778,
+      0.029441,
+      0.029441,
+      0.032175,
+      0.032175,
+      0.011251
+    ],
+    "ln_Z0": -105.9429,
+    "ln_Z1_ind": -105.9043,
+    "ln_Z1_hier": -105.9082,
+    "ln_BF01_ind": -0.0386,
+    "ln_BF01_hier": -0.0347,
+    "spread_deg": 4.4666,
+    "cochran_Q": 0.5172,
+    "cochran_p_chi2": 0.772144,
+    "mean_bhattacharyya": 0.9361,
+    "tau_posterior_median_deg": 3.7586,
+    "tau_posterior_90_upper_deg": 9.3977,
+    "classes": {
+      "C1_AIRFOIL": {
+        "mean_lat": -31.2633,
+        "sd_lat": 5.624,
+        "map_lat": -33.0,
+        "ci90": [
+          -39.9543,
+          -21.7007
+        ],
+        "posterior": [
+          0.047723,
+          0.049871,
+          0.056982,
+          0.061198,
+          0.062818,
+          0.062818,
+          0.057462,
+          0.063439,
+          0.055628,
+          0.058715,
+          0.052999,
+          0.052999,
+          0.046768,
+          0.046768,
+          0.03495,
+          0.03495,
+          0.030402,
+          0.030402,
+          0.033178,
+          0.033178,
+          0.026751
+        ]
+      },
+      "C2_FLAT_PANEL": {
+        "mean_lat": -26.7967,
+        "sd_lat": 4.5463,
+        "map_lat": -22.0,
+        "ci90": [
+          -35.4145,
+          -20.8946
+        ],
+        "posterior": [
+          0.003471,
+          0.00397,
+          0.007505,
+          0.010139,
+          0.015714,
+          0.015714,
+          0.026515,
+          0.036764,
+          0.043573,
+          0.055012,
+          0.067164,
+          0.067164,
+          0.069821,
+          0.069821,
+          0.075566,
+          0.075566,
+          0.068612,
+          0.068612,
+          0.081703,
+          0.081703,
+          0.055891
+        ]
+      },
+      "C3_CURVED_INTERIOR": {
+        "mean_lat": -30.8424,
+        "sd_lat": 5.0824,
+        "map_lat": -31.0,
+        "ci90": [
+          -39.28,
+          -22.2968
+        ],
+        "posterior": [
+          0.029483,
+          0.028495,
+          0.044625,
+          0.046507,
+          0.058624,
+          0.058624,
+          0.06763,
+          0.070029,
+          0.06961,
+          0.070529,
+          0.064429,
+          0.064429,
+          0.057473,
+          0.057473,
+          0.041121,
+          0.041121,
+          0.030793,
+          0.030793,
+          0.025896,
+          0.025896,
+          0.016418
+        ]
+      }
+    }
+  },
+  "model_a_diagnostics": {
+    "n_drog_pairs": 61416,
+    "n_undrog_pairs": 122112,
+    "n_drog_cells_direct": 1053,
+    "n_undrog_cells_direct": 1049,
+    "mean_dlat_30d_drog": -0.12298741434358251,
+    "mean_dlat_30d_undrog": 0.31960720319403113,
+    "mean_dlon_30d_drog": 0.9207480941043013,
+    "mean_dlon_30d_undrog": 0.8667916420152102
+  },
+  "model_a_physics_scan": {
+    "A_all_drogued": {
+      "weights": {
+        "C1_AIRFOIL": 0.0,
+        "C2_FLAT_PANEL": 0.0,
+        "C3_CURVED_INTERIOR": 0.0
+      },
+      "combined_mean_lat": -22.4175,
+      "combined_sd_lat": 2.2334,
+      "ln_Z0": -107.1438,
+      "ln_BF01_hier": 0.5694,
+      "ln_BF01_ind": 1.4076,
+      "cochran_Q": 0.027,
+      "spread_deg": 0.8154,
+      "class_means": {
+        "C1_AIRFOIL": -24.9103,
+        "C2_FLAT_PANEL": -24.0949,
+        "C3_CURVED_INTERIOR": -24.6768
+      }
+    },
+    "A_all_undrogued": {
+      "weights": {
+        "C1_AIRFOIL": 1.0,
+        "C2_FLAT_PANEL": 1.0,
+        "C3_CURVED_INTERIOR": 1.0
+      },
+      "combined_mean_lat": -36.3025,
+      "combined_sd_lat": 2.6673,
+      "ln_Z0": -105.0331,
+      "ln_BF01_hier": 0.2727,
+      "ln_BF01_ind": 0.6862,
+      "cochran_Q": 0.5139,
+      "spread_deg": 4.6887,
+      "class_means": {
+        "C1_AIRFOIL": -31.2633,
+        "C2_FLAT_PANEL": -35.952,
+        "C3_CURVED_INTERIOR": -34.05
+      }
+    },
+    "A_preregistered": {
+      "weights": {
+        "C1_AIRFOIL": 1.0,
+        "C2_FLAT_PANEL": 0.25,
+        "C3_CURVED_INTERIOR": 0.7
+      },
+      "combined_mean_lat": -29.1471,
+      "combined_sd_lat": 3.9915,
+      "ln_Z0": -105.9429,
+      "ln_BF01_hier": -0.0347,
+      "ln_BF01_ind": -0.0386,
+      "cochran_Q": 0.5172,
+      "spread_deg": 4.4666,
+      "class_means": {
+        "C1_AIRFOIL": -31.2633,
+        "C2_FLAT_PANEL": -26.7967,
+        "C3_CURVED_INTERIOR": -30.8424
+      }
+    },
+    "A_inverted": {
+      "weights": {
+        "C1_AIRFOIL": 0.0,
+        "C2_FLAT_PANEL": 1.0,
+        "C3_CURVED_INTERIOR": 0.3
+      },
+      "combined_mean_lat": -29.4892,
+      "combined_sd_lat": 4.2743,
+      "ln_Z0": -108.0566,
+      "ln_BF01_hier": -0.9274,
+      "ln_BF01_ind": -1.5477,
+      "cochran_Q": 4.6698,
+      "spread_deg": 11.0417,
+      "class_means": {
+        "C1_AIRFOIL": -24.9103,
+        "C2_FLAT_PANEL": -35.952,
+        "C3_CURVED_INTERIOR": -27.0573
+      }
+    }
+  },
+  "model_b_preregistered": {
+    "combined_mean_lat": -32.4062,
+    "combined_sd_lat": 4.6524,
+    "combined_map_lat": -40.0,
+    "combined_ci90": [
+      -40.0,
+      -27.0312
+    ],
+    "combined_posterior": [
+      0.130071,
+      0.050231,
+      0.036802,
+      0.040716,
+      0.02199,
+      0.049817,
+      0.022874,
+      0.033069,
+      0.114722,
+      0.128788,
+      0.00641,
+      0.11115,
+      0.12729,
+      0.078519,
+      0.003673,
+      0.025964,
+      0.016862,
+      0.000294,
+      0.000291,
+      7.2e-05,
+      0.000394
+    ],
+    "ln_Z0": -131.0251,
+    "ln_Z1_ind": -131.1229,
+    "ln_Z1_hier": -131.0245,
+    "ln_BF01_ind": 0.0978,
+    "ln_BF01_hier": -0.0006,
+    "spread_deg": 3.9118,
+    "cochran_Q": 0.34,
+    "cochran_p_chi2": 0.843666,
+    "mean_bhattacharyya": 0.8927,
+    "tau_posterior_median_deg": 3.5162,
+    "tau_posterior_90_upper_deg": 9.1057,
+    "classes": {
+      "C1_AIRFOIL": {
+        "mean_lat": -30.5525,
+        "sd_lat": 5.1745,
+        "map_lat": -35.0,
+        "ci90": [
+          -39.7524,
+          -22.0419
+        ],
+        "posterior": [
+          0.043587,
+          0.025903,
+          0.031899,
+          0.03238,
+          0.041245,
+          0.115265,
+          0.03115,
+          0.049419,
+          0.060154,
+          0.073556,
+          0.056125,
+          0.058647,
+          0.108949,
+          0.040014,
+          0.04305,
+          0.052559,
+          0.045073,
+          0.012489,
+          0.029786,
+          0.026378,
+          0.022373
+        ]
+      },
+      "C2_FLAT_PANEL": {
+        "mean_lat": -31.234,
+        "sd_lat": 5.0609,
+        "map_lat": -27.0,
+        "ci90": [
+          -39.5921,
+          -24.511
+        ],
+        "posterior": [
+          0.02968,
+          0.049813,
+          0.080414,
+          0.104903,
+          0.025936,
+          0.022071,
+          0.032852,
+          0.019152,
+          0.057857,
+          0.093692,
+          0.02956,
+          0.082074,
+          0.102166,
+          0.107515,
+          0.015263,
+          0.075657,
+          0.04375,
+          0.007629,
+          0.004126,
+          0.003102,
+          0.012786
+        ]
+      },
+      "C3_CURVED_INTERIOR": {
+        "mean_lat": -34.4643,
+        "sd_lat": 5.0257,
+        "map_lat": -40.0,
+        "ci90": [
+          -40.0,
+          -25.572
+        ],
+        "posterior": [
+          0.251418,
+          0.097346,
+          0.035875,
+          0.029973,
+          0.051403,
+          0.048967,
+          0.055892,
+          0.087366,
+          0.082427,
+          0.046729,
+          0.009662,
+          0.057742,
+          0.028596,
+          0.045638,
+          0.013979,
+          0.016327,
+          0.021383,
+          0.007703,
+          0.005921,
+          0.00221,
+          0.003443
+        ]
+      }
+    }
+  },
+  "model_b_backward_crosscheck": {
+    "combined_mean_lat": -20.5409,
+    "combined_sd_lat": 0.8399,
+    "combined_map_lat": -20.0,
+    "combined_ci90": [
+      -22.8165,
+      -20.0799
+    ],
+    "combined_posterior": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1e-06,
+      3e-06,
+      8e-06,
+      2.8e-05,
+      0.000105,
+      0.000412,
+      0.001669,
+      0.006679,
+      0.025273,
+      0.086225,
+      0.254002,
+      0.625594
+    ],
+    "ln_Z0": -43.368,
+    "ln_Z1_ind": -45.7848,
+    "ln_Z1_hier": -44.6343,
+    "ln_BF01_ind": 2.4168,
+    "ln_BF01_hier": 1.2663,
+    "spread_deg": 4.5597,
+    "cochran_Q": 0.9524,
+    "cochran_p_chi2": 0.621145,
+    "mean_bhattacharyya": 0.874,
+    "tau_posterior_median_deg": 1.2712,
+    "tau_posterior_90_upper_deg": 5.2471,
+    "classes": {
+      "C1_AIRFOIL": {
+        "mean_lat": -25.4934,
+        "sd_lat": 5.7095,
+        "map_lat": -20.0,
+        "ci90": [
+          -38.6102,
+          -20.2918
+        ],
+        "posterior": [
+          0.021089,
+          0.021052,
+          0.020158,
+          0.018933,
+          0.017974,
+          0.017613,
+          0.017867,
+          0.018635,
+          0.019881,
+          0.021689,
+          0.024193,
+          0.027526,
+          0.031846,
+          0.037466,
+          0.045,
+          0.055384,
+          0.069707,
+          0.088821,
+          0.112867,
+          0.140958,
+          0.171339
+        ]
+      },
+      "C2_FLAT_PANEL": {
+        "mean_lat": -20.9337,
+        "sd_lat": 1.2602,
+        "map_lat": -20.0,
+        "ci90": [
+          -23.9153,
+          -20.1017
+        ],
+        "posterior": [
+          1e-06,
+          2e-06,
+          3e-06,
+          5e-06,
+          9e-06,
+          1.8e-05,
+          3.3e-05,
+          5.7e-05,
+          9.5e-05,
+          0.000154,
+          0.000256,
+          0.000453,
+          0.000881,
+          0.001894,
+          0.004401,
+          0.010671,
+          0.025919,
+          0.060774,
+          0.133555,
+          0.269287,
+          0.491534
+        ]
+      },
+      "C3_CURVED_INTERIOR": {
+        "mean_lat": -23.6432,
+        "sd_lat": 4.0754,
+        "map_lat": -20.0,
+        "ci90": [
+          -33.1753,
+          -20.2648
+        ],
+        "posterior": [
+          0.008555,
+          0.007953,
+          0.007049,
+          0.006098,
+          0.005398,
+          0.005096,
+          0.005185,
+          0.005657,
+          0.006641,
+          0.008474,
+          0.011727,
+          0.017169,
+          0.025575,
+          0.037447,
+          0.052888,
+          0.071781,
+          0.093977,
+          0.119013,
+          0.145401,
+          0.170096,
+          0.188819
+        ]
+      }
+    }
+  },
+  "model_b_physics_scan": {
+    "V0_NO_WINDAGE": {
+      "combined_mean_lat": -31.5198,
+      "combined_sd_lat": 6.6923,
+      "ln_Z0": -132.8798,
+      "ln_BF01_hier": 0.1609,
+      "ln_BF01_ind": 0.1887,
+      "cochran_Q": 0.025,
+      "spread_deg": 1.1863,
+      "mean_bhattacharyya": 0.7468,
+      "class_means": {
+        "C1_AIRFOIL": -31.3084,
+        "C2_FLAT_PANEL": -30.1379,
+        "C3_CURVED_INTERIOR": -30.122
+      },
+      "class_sds": {
+        "C1_AIRFOIL": 6.4117,
+        "C2_FLAT_PANEL": 5.8645,
+        "C3_CURVED_INTERIOR": 5.0375
+      }
+    },
+    "V1_UNIFORM_STOKES_NO_LEEWAY": {
+      "combined_mean_lat": -35.284,
+      "combined_sd_lat": 3.6549,
+      "ln_Z0": -127.376,
+      "ln_BF01_hier": -0.1289,
+      "ln_BF01_ind": 0.0365,
+      "cochran_Q": 0.713,
+      "spread_deg": 5.889,
+      "mean_bhattacharyya": 0.8148,
+      "class_means": {
+        "C1_AIRFOIL": -29.5682,
+        "C2_FLAT_PANEL": -35.4572,
+        "C3_CURVED_INTERIOR": -33.3458
+      },
+      "class_sds": {
+        "C1_AIRFOIL": 5.6012,
+        "C2_FLAT_PANEL": 4.1555,
+        "C3_CURVED_INTERIOR": 4.9999
+      }
+    },
+    "V2_PREREGISTERED_CSIRO": {
+      "combined_mean_lat": -32.4062,
+      "combined_sd_lat": 4.6524,
+      "ln_Z0": -131.0251,
+      "ln_BF01_hier": -0.0006,
+      "ln_BF01_ind": 0.0978,
+      "cochran_Q": 0.34,
+      "spread_deg": 3.9118,
+      "mean_bhattacharyya": 0.8927,
+      "class_means": {
+        "C1_AIRFOIL": -30.5525,
+        "C2_FLAT_PANEL": -31.234,
+        "C3_CURVED_INTERIOR": -34.4643
+      },
+      "class_sds": {
+        "C1_AIRFOIL": 5.1745,
+        "C2_FLAT_PANEL": 5.0609,
+        "C3_CURVED_INTERIOR": 5.0257
+      }
+    },
+    "V3_REVERSED_LEEWAY_C1": {
+      "combined_mean_lat": -36.1141,
+      "combined_sd_lat": 4.323,
+      "ln_Z0": -128.8473,
+      "ln_BF01_hier": 0.1384,
+      "ln_BF01_ind": 0.3894,
+      "cochran_Q": 0.2508,
+      "spread_deg": 3.2303,
+      "mean_bhattacharyya": 0.9103,
+      "class_means": {
+        "C1_AIRFOIL": -34.1811,
+        "C2_FLAT_PANEL": -31.234,
+        "C3_CURVED_INTERIOR": -34.4643
+      },
+      "class_sds": {
+        "C1_AIRFOIL": 5.0484,
+        "C2_FLAT_PANEL": 5.0609,
+        "C3_CURVED_INTERIOR": 5.0257
+      }
+    },
+    "V4_SWAPPED_C1_C2": {
+      "combined_mean_lat": -33.8024,
+      "combined_sd_lat": 4.2827,
+      "ln_Z0": -131.831,
+      "ln_BF01_hier": -0.1708,
+      "ln_BF01_ind": -0.1944,
+      "cochran_Q": 1.1016,
+      "spread_deg": 6.5744,
+      "mean_bhattacharyya": 0.7894,
+      "class_means": {
+        "C1_AIRFOIL": -28.1393,
+        "C2_FLAT_PANEL": -34.7137,
+        "C3_CURVED_INTERIOR": -34.4643
+      },
+      "class_sds": {
+        "C1_AIRFOIL": 5.3528,
+        "C2_FLAT_PANEL": 3.9096,
+        "C3_CURVED_INTERIOR": 5.0257
+      }
+    }
+  },
+  "sensitivity_pure_gdp_currents": {
+    "combined_mean_lat": -33.7478,
+    "combined_sd_lat": 3.4597,
+    "combined_map_lat": -35.0,
+    "combined_ci90": [
+      -40.0,
+      -28.6839
+    ],
+    "combined_posterior": [
+      0.071492,
+      0.017832,
+      0.013757,
+      0.017789,
+      0.130972,
+      0.262307,
+      0.09374,
+      0.05618,
+      0.057541,
+      0.189362,
+      0.018982,
+      0.018409,
+      0.005176,
+      0.010221,
+      0.005389,
+      0.007422,
+      0.003899,
+      0.001666,
+      0.0111,
+      0.00209,
+      0.004674
+    ],
+    "ln_Z0": -129.7987,
+    "ln_Z1_ind": -129.8783,
+    "ln_Z1_hier": -129.8188,
+    "ln_BF01_ind": 0.0795,
+    "ln_BF01_hier": 0.0201,
+    "spread_deg": 4.2448,
+    "cochran_Q": 0.4236,
+    "cochran_p_chi2": 0.809127,
+    "mean_bhattacharyya": 0.8822,
+    "tau_posterior_median_deg": 3.5209,
+    "tau_posterior_90_upper_deg": 9.1543,
+    "classes": {
+      "C1_AIRFOIL": {
+        "mean_lat": -30.9276,
+        "sd_lat": 6.0936,
+        "map_lat": -40.0,
+        "ci90": [
+          -40.0,
+          -21.9146
+        ],
+        "posterior": [
+          0.080933,
+          0.06385,
+          0.033517,
+          0.053708,
+          0.070631,
+          0.058652,
+          0.037954,
+          0.029832,
+          0.060245,
+          0.031764,
+          0.065921,
+          0.033317,
+          0.050818,
+          0.028538,
+          0.063555,
+          0.02789,
+          0.064303,
+          0.022018,
+          0.070129,
+          0.028393,
+          0.024032
+        ]
+      },
+      "C2_FLAT_PANEL": {
+        "mean_lat": -29.5269,
+        "sd_lat": 5.7202,
+        "map_lat": -31.0,
+        "ci90": [
+          -39.4412,
+          -20.6942
+        ],
+        "posterior": [
+          0.027229,
+          0.040747,
+          0.014736,
+          0.030368,
+          0.03315,
+          0.078432,
+          0.049112,
+          0.060503,
+          0.021446,
+          0.169317,
+          0.02945,
+          0.069386,
+          0.015375,
+          0.035122,
+          0.035466,
+          0.043397,
+          0.036985,
+          0.020568,
+          0.081362,
+          0.035824,
+          0.072026
+        ]
+      },
+      "C3_CURVED_INTERIOR": {
+        "mean_lat": -33.7717,
+        "sd_lat": 3.8947,
+        "map_lat": -35.0,
+        "ci90": [
+          -40.0,
+          -26.9258
+        ],
+        "posterior": [
+          0.079653,
+          0.016829,
+          0.068388,
+          0.026779,
+          0.137343,
+          0.140005,
+          0.123479,
+          0.076425,
+          0.109349,
+          0.086449,
+          0.024007,
+          0.019553,
+          0.016266,
+          0.025038,
+          0.00587,
+          0.015056,
+          0.004025,
+          0.009033,
+          0.004776,
+          0.005046,
+          0.00663
+        ]
+      }
+    }
+  },
+  "sensitivity_wait_prior": {
+    "wait_30d": {
+      "combined_mean_lat": -34.3905,
+      "ln_BF01_hier": 0.0167,
+      "cochran_Q": 0.3669,
+      "spread_deg": 3.866
+    },
+    "wait_60d": {
+      "combined_mean_lat": -32.4062,
+      "ln_BF01_hier": -0.0006,
+      "cochran_Q": 0.34,
+      "spread_deg": 3.9118
+    },
+    "wait_120d": {
+      "combined_mean_lat": -31.1525,
+      "ln_BF01_hier": 0.0514,
+      "cochran_Q": 0.3845,
+      "spread_deg": 4.199
+    }
+  },
+  "loo_jackknife_model_b": [
+    {
+      "dropped_item": "REU_FLAPERON",
+      "dropped_class": "C1_AIRFOIL",
+      "combined_mean_lat": -33.2396,
+      "ln_BF01_hier": -0.0185,
+      "cochran_Q": 0.2866,
+      "spread_deg": 3.4608
+    },
+    {
+      "dropped_item": "PEMBA_OUTBOARD_FLAP",
+      "dropped_class": "C1_AIRFOIL",
+      "combined_mean_lat": -32.4607,
+      "ln_BF01_hier": -0.0031,
+      "cochran_Q": 0.4429,
+      "spread_deg": 4.8963
+    },
+    {
+      "dropped_item": "MOZ_FLAP_FAIRING",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -34.1284,
+      "ln_BF01_hier": 0.0496,
+      "cochran_Q": 0.3041,
+      "spread_deg": 3.9118
+    },
+    {
+      "dropped_item": "MOZ_HORIZ_STAB",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -33.7683,
+      "ln_BF01_hier": 0.0385,
+      "cochran_Q": 0.2983,
+      "spread_deg": 3.9118
+    },
+    {
+      "dropped_item": "MAU_ILOT_BERNACHE",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -31.9098,
+      "ln_BF01_hier": -0.0293,
+      "cochran_Q": 0.4035,
+      "spread_deg": 3.9855
+    },
+    {
+      "dropped_item": "MAD_SAINTE_MARIE",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -31.9323,
+      "ln_BF01_hier": 0.0386,
+      "cochran_Q": 0.4264,
+      "spread_deg": 4.178
+    },
+    {
+      "dropped_item": "MAD_ANTSIRAKA",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -31.9004,
+      "ln_BF01_hier": 0.042,
+      "cochran_Q": 0.4355,
+      "spread_deg": 4.2467
+    },
+    {
+      "dropped_item": "ZAF_EAST_LONDON",
+      "dropped_class": "C2_FLAT_PANEL",
+      "combined_mean_lat": -32.3645,
+      "ln_BF01_hier": -0.1771,
+      "cochran_Q": 0.2995,
+      "spread_deg": 3.9118
+    },
+    {
+      "dropped_item": "ZAF_MOSSEL_COWLING",
+      "dropped_class": "C3_CURVED_INTERIOR",
+      "combined_mean_lat": -32.1965,
+      "ln_BF01_hier": 0.0728,
+      "cochran_Q": 0.2709,
+      "spread_deg": 3.4751
+    },
+    {
+      "dropped_item": "ROD_CABIN_BULKHEAD",
+      "dropped_class": "C3_CURVED_INTERIOR",
+      "combined_mean_lat": -31.0269,
+      "ln_BF01_hier": 0.0869,
+      "cochran_Q": 0.0661,
+      "spread_deg": 1.9269
+    },
+    {
+      "dropped_item": "MAU_RIAMBEL_INTERIOR",
+      "dropped_class": "C3_CURVED_INTERIOR",
+      "combined_mean_lat": -31.059,
+      "ln_BF01_hier": 0.092,
+      "cochran_Q": 0.075,
+      "spread_deg": 2.059
+    },
+    {
+      "dropped_item": "ZAF_KNYSNA_COWLING",
+      "dropped_class": "C3_CURVED_INTERIOR",
+      "combined_mean_lat": -33.2803,
+      "ln_BF01_hier": -0.0864,
+      "cochran_Q": 0.4129,
+      "spread_deg": 4.1785
+    }
+  ],
+  "runtime_sec": 723.73
+}
