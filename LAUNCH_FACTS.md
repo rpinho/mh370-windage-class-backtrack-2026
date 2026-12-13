@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-windage-class-backtrack-2026
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25165563 (Concept DOI: `10.5281/zenodo.25165562`; Record: https://zenodo.org/records/25165563)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`7/7` pytest passed). Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 **`VERDICT: ACCEPT`** (`7/7` pytest passed with raw data, `5 passed / 2 skipped` without raw data; fresh-clone bit-for-bit reproducibility verified — see `REFEREE_R1.md`).

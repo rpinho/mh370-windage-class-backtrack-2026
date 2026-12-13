@@ -1,5 +1,6 @@
 # MH370 Per-Item Windage-Class Backtrack Agreement Test (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165563.svg)](https://doi.org/10.5281/zenodo.25165563)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **AI-Assistance & Peer-Review Disclosure:** Directed by Ricardo Pinho (`ORCID: 0009-0006-2744-2599`); analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`7/7` pytest passing with raw data; `5 passed / 2 skipped` without raw data). **Not externally peer-reviewed.**
@@ -56,7 +57,7 @@ Three independent components were frozen and calibrated across **4,500 blind pre
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install numpy scipy netCDF4 pytest
+pip install numpy scipy pytest
 
 # 1. Run permanent unit & regression suite (5 passed, 2 skipped without raw data; 7/7 pass with data/)
 pytest -v
@@ -66,6 +67,10 @@ python -m src.unblind --data-dir data --checksums data_checksums.json --freeze F
 ```
 
 ## Citation
+
+If you use this code, data provenance, or analysis, please cite:
+
+> Pinho, R. (2026). *Pre-Registered Per-Item Windage-Class Agreement Test for MH370 7th-Arc Drift Inversion (NOAA GDP Markov, Stokes + CSIRO Leeway Ensemble, and Hierarchical Bayes)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25165563 (Concept DOI: `10.5281/zenodo.25165562`)
 
 See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
